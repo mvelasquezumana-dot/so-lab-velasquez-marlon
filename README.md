@@ -14,7 +14,7 @@ Universidad Tecnológica de Pereira · Tecnología en Desarrollo de Software
 | Versión de cgroups | cgroup v2 | `cgroup2fs` (`stat -fc %T /sys/fs/cgroup`) |
 
 ## 3. Cómo instalar y ejecutar (manual de usuario)
-1. Requisitos: Ubuntu Server nativo (4 núcleos, 11359 MiB RAM) con `curl`, `unzip`, `strace`, `iproute2` y `apache2-utils`.
+1. Requisitos: Ubuntu 26.04.1 LTS kernel Linux 7.0 (4 núcleos, 11359 MiB RAM) con `curl`, `unzip`, `strace`, `iproute2` y `apache2-utils`.
 2. Instalación de Docker: Docker Engine instalado en Ubuntu con `Cgroup Driver: systemd` y `Cgroup Version: 2`.
 3. Levantar el laboratorio:
 
